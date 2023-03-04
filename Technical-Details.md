@@ -16,4 +16,4 @@ Agent turn orders are randomized at the start of each timestep, and each agent a
 sugarscape.py consists of one environment object and one to many agent objects.
 
 ### Following the Book as Closely as Possible
-This implementation follows the original Sugarscape implementation in Growing Artificial Societies: Social Science from the Bottom Up as closely as possible.
+This implementation follows the original Sugarscape implementation in "Growing Artificial Societies: Social Science from the Bottom Up" as closely as possible.
